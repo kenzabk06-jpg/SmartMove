@@ -1,0 +1,5 @@
+Model,Accuracy (%),Macro F1 (%)
+KNN,88.43,88.09
+Logistic Regression,94.98,95.0
+Random Forest,92.26,92.06
+SVM,96.17,96.15
